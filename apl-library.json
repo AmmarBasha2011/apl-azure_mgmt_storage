@@ -1,0 +1,20 @@
+{
+  "name": "azure_mgmt_storage",
+  "package": "azure-mgmt-storage",
+  "version": "1.0.0",
+  "title": "مكتبة azure_mgmt_storage — إدارة التخزين في أزور للغة APL",
+  "description": "إدارة التخزين في أزور. كلمات عربية للغة APL تلف حزمة azure.mgmt.storage.",
+  "entry": "azure_mgmt_storage_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "azure-mgmt-storage"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "azure_mgmt_storage"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-azure_mgmt_storage"
+}
